@@ -1,4 +1,4 @@
-#formater-pdf-viewer-vjs
+# formater-pdf-viewer-vjs
 ## Note
 > Your pdf file must be on the same domain than your html page  
 Or You must add an `Access-Control-Allow-Origin` directive when you serve your pdf file
